@@ -1,1 +1,0 @@
-# projekt-koncowy-SaraZygan-JakubZajkowski
